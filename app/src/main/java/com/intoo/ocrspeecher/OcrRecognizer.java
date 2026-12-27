@@ -41,8 +41,8 @@ public class OcrRecognizer implements ThreadFactory
     private String OCRText;
     private String FROM;
     private String TO;
-    //TODO add the APIKEY from Google
-    private static String APIKEY = "AIzaSyAdpXTVRDzjUDjwD9__AWmeP-n_z95-_mM";
+    // Google Translate API key: removed (the original key has been revoked).
+    private static String APIKEY = "";
 
     /**
      * OcrRecognizer class constructor
