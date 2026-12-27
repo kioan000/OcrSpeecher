@@ -25,4 +25,9 @@ The idea was to run everything locally, on the phone, with no server involved. I
 
 My code is under the [MIT License](LICENSE). You can reuse it as long as you keep the copyright notice, which credits me and links to this repository.
 
-The bundled libraries and the Tesseract data are not mine and keep their own licenses.
+The MIT License does not cover the parts I did not write. The bundled libraries and the Tesseract data keep their own licenses, and some app code is adapted from Stack Overflow answers under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/):
+
+- `MyImageView.java`, draggable corners: [Chintan Rathod](https://stackoverflow.com/a/16359284) and [Nguyen Minh Binh](https://stackoverflow.com/a/17807469)
+- `MySurfaceView.java`, camera orientation: [Louis GRIGNON](https://stackoverflow.com/a/26979987) and [hnviet](https://stackoverflow.com/a/6991886)
+- `Utility.java`, bitmap rotation: [ramaral](https://stackoverflow.com/a/20480741)
+- `Utility.java`, copying assets: [Serhii Bohutskyi](https://stackoverflow.com/a/19745814)
